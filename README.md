@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,359 · **Forks**: 105 · **Open issues**: 310 · **Contributors**: 33
+- **Stars**: 2,359 · **Forks**: 106 · **Open issues**: 310 · **Contributors**: 33
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-09-30 | 1 | 4 | 2 | 0 | 2 | 4 |
-| 90d | 2026-08-31 | 1 | 7 | 3 | 0 | 3 | 12 |
-| last180d | 2026-06-02 | 2 | 13 | 3 | 1 | 3 | 15 |
-| 360d | 2025-12-04 | 8 | 37 | 5 | 11 | 3 | 45 |
-| last720d | 2024-12-09 | 21 | 93 | 6 | 64 | 4 | 113 |
+| 30d | 2026-10-31 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-01 | 1 | 3 | 2 | 0 | 2 | 0 |
+| 90d | 2026-09-01 | 1 | 7 | 3 | 0 | 3 | 0 |
+| last180d | 2026-06-03 | 2 | 13 | 3 | 1 | 3 | 0 |
+| 360d | 2025-12-05 | 8 | 37 | 5 | 11 | 3 | 0 |
+| last720d | 2024-12-10 | 21 | 93 | 6 | 64 | 4 | 113 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for BlackSheep lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:24:21Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:28:19Z._
