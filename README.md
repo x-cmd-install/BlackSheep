@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,360 · **Forks**: 106 · **Open issues**: 310 · **Contributors**: 33
+- **Stars**: 2,360 · **Forks**: 107 · **Open issues**: 310 · **Contributors**: 33
 
 ## Totals (cumulative)
 
-- **Releases**: 81 · **Merged PRs**: 247 · **Open PRs**: 6 · **Closed issues**: 305 · **Open issues**: 5 · **Commits**: 392
+- **Releases**: 81 · **Merged PRs**: 247 · **Open PRs**: 8 · **Closed issues**: 305 · **Open issues**: 5 · **Commits**: 392
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-05 | 1 | 3 | 2 | 0 | 2 | 4 |
-| 90d | 2026-09-05 | 1 | 7 | 3 | 0 | 3 | 12 |
-| last180d | 2026-06-07 | 1 | 12 | 3 | 1 | 3 | 12 |
-| 360d | 2025-12-09 | 8 | 37 | 5 | 9 | 3 | 45 |
-| last720d | 2024-12-14 | 21 | 93 | 6 | 64 | 4 | 113 |
+| 30d | 2026-11-05 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last60d | 2026-10-06 | 1 | 3 | 4 | 0 | 2 | 4 |
+| 90d | 2026-09-06 | 1 | 7 | 5 | 0 | 3 | 12 |
+| last180d | 2026-06-08 | 1 | 12 | 5 | 1 | 3 | 12 |
+| 360d | 2025-12-10 | 8 | 37 | 7 | 9 | 3 | 45 |
+| last720d | 2024-12-15 | 21 | 93 | 8 | 64 | 4 | 113 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for BlackSheep lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:12:16Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:55:15Z._
