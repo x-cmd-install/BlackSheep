@@ -14,11 +14,11 @@ x install BlackSheep
 
 ## Code insight
 
-Total: **50,871** lines of code across **214** files in the top 5 languages.
+Total: **51,264** lines of code across **214** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 48,042 | 1,516 | 11,935 | 188 |
+| Python | 48,435 | 1,524 | 12,001 | 188 |
 | Cython | 2,366 | 120 | 633 | 16 |
 | Html | 133 | 0 | 2 | 7 |
 | Css | 87 | 0 | 14 | 2 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.6.4` (2026-10-11)
-- **Last commit**: 2026-10-12
+- **Latest**: `v2.7.0` (2026-12-23)
+- **Last commit**: 2026-12-23
 
 ## Popularity
 
-- **Stars**: 2,362 · **Forks**: 107 · **Open issues**: 310 · **Contributors**: 33
+- **Stars**: 2,361 · **Forks**: 107 · **Open issues**: 310 · **Contributors**: 33
 
 ## Totals (cumulative)
 
-- **Releases**: 81 · **Merged PRs**: 247 · **Open PRs**: 8 · **Closed issues**: 305 · **Open issues**: 5 · **Commits**: 392
+- **Releases**: 82 · **Merged PRs**: 248 · **Open PRs**: 8 · **Closed issues**: 305 · **Open issues**: 5 · **Commits**: 393
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 0 | 0 | 4 | 0 | 1 | 0 |
-| 90d | 2026-09-24 | 1 | 4 | 4 | 0 | 2 | 4 |
-| last180d | 2026-06-26 | 1 | 11 | 5 | 0 | 3 | 12 |
-| 360d | 2025-12-28 | 8 | 37 | 7 | 7 | 3 | 40 |
-| last720d | 2025-01-02 | 21 | 92 | 8 | 64 | 4 | 113 |
+| 30d | 2026-11-24 | 1 | 1 | 2 | 0 | 0 | 1 |
+| last60d | 2026-10-25 | 1 | 1 | 4 | 0 | 1 | 1 |
+| 90d | 2026-09-25 | 2 | 5 | 4 | 0 | 2 | 5 |
+| last180d | 2026-06-27 | 2 | 12 | 5 | 0 | 3 | 13 |
+| 360d | 2025-12-29 | 9 | 38 | 7 | 7 | 3 | 41 |
+| last720d | 2025-01-03 | 22 | 93 | 8 | 64 | 4 | 114 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for BlackSheep lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:14:19Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:59:41Z._
